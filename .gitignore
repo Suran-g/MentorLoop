@@ -1,0 +1,33 @@
+# Android / Gradle / IDE
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# Local build artifacts
+*.apk
+*.aab
+
+# Local planning notes and ticket drafts
+.scratch/
+
+# Signing and secrets — never commit
+keystore.properties
+signing.properties
+secrets.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.key
+*.pem
+.env
+.env.*
